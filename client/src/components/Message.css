@@ -1,0 +1,20 @@
+.alert {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 200px;
+  transform: translateX(-50%);
+  background-color: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 6px;
+  color: rgba(0,0,0,0.65);
+  padding: 8px 15px 8px 45px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+.alert-icon {
+  position: absolute;
+  top: 9.5px;
+  left: 16px;
+  color: #1890ff;
+}

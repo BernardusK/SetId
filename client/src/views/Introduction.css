@@ -1,0 +1,72 @@
+.introduction {
+  position: relative;
+  overflow-x: hidden;
+}
+.container {
+  --n: 4;
+  display: flex;
+  align-items: center;
+  width: calc(var(--n) * 100%);
+  transform: translate(calc(var(--i, 0) / var(--n) * -100%));
+}
+.bullets {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 20px;
+  text-align: center;
+  margin: 0 auto;
+}
+.bullet {
+  padding: 10px;
+  color: white;
+  cursor: pointer;
+}
+.bullet.color {
+  color: black;
+}
+.page,
+.page,
+.page,
+.page {
+  height: 100vh;
+  width: calc(100% / var(--n));
+  /* width: 100%;
+  width: calc(100%/var(--n)); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.page > .title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+.page > .image {
+  width: 80%;
+  height: 280px;
+}
+.page > .subtitle {
+  margin-top: 24px;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+  color: #e3e3e3;
+}
+.page1 {
+  background-color: rgb(101, 195, 197);
+}
+.page2 {
+  background-color: rgb(227, 115, 68);
+}
+.page3 {
+  background-color: rgb(175, 201,	88);
+}
+.page4 {
+  background-color: rgb(47, 47, 64);
+}

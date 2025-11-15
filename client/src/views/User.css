@@ -1,0 +1,34 @@
+.user-primary {
+  padding: 0 24px;
+  display: flex;
+}
+.user-primary img {
+  width: 83px;
+  height: 83px;
+  border-radius: 6px;
+}
+.user-primary div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 10px;
+}
+.user-primary div span.title {
+  font-size: 18px;
+  text-decoration: underline;
+}
+.user-primary div span {
+  font-size: 16px;
+}
+
+.user-biodata {
+  padding: 0 24px;
+}
+.user-biodata > .biodata {
+  background-color: rgb(238, 111, 45);
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  height: 45px;
+  flex: 0 0 200px;
+}

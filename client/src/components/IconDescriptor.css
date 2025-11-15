@@ -1,0 +1,27 @@
+
+.icon {
+  cursor: pointer;
+  width: 48px;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+}
+.icon.highlight {
+  filter: invert(0.5) sepia(1) saturate(66) hue-rotate(135deg);
+  color: rgb(82, 170, 84);
+}
+.icon:hover img {
+  filter: invert(0.5) sepia(1) saturate(66) hue-rotate(135deg);
+}
+.icon:hover span {
+  color: rgb(82, 170, 84);
+}
+.icon img {
+  width: 24px;
+  height: 24px;
+  text-align: center;
+}
+.icon span {
+  display: block;
+  font-size: 10px;
+}

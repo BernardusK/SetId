@@ -1,0 +1,26 @@
+.settings-list {
+  padding: 0 24px;
+}
+.settings-list > .settings-list-item {
+  border-top: 1px solid #e3e3e3;
+  display: flex;
+  padding: 20px 0;
+}
+.settings-list > .settings-list-item:last-child {
+  border-bottom: 1px solid #e3e3e3;
+}
+.settings-list > .settings-list-item > .list-item-provider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+.settings-list > .settings-list-item > .list-item-provider > .list-item-descriptor {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+}
+.settings-list > .settings-list-item > .list-item-provider > .list-item-arrow {
+  width: 26px;
+  height: 26px;
+}

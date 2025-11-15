@@ -1,0 +1,84 @@
+.dd-wrapper {
+  user-select: none;
+  position: relative;
+}
+
+.dd-wrapper > .dd-header {
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  border: 1px solid rgb(223, 223, 223);
+  border-radius: 3px;
+  cursor: default;
+  position: relative;
+  background-color: white;
+}
+
+.dd-wrapper > .dd-header > span {
+  margin-right: 20px;
+}
+
+.dd-wrapper > .dd-header > img {
+  width: 20px;
+  height: 20px;
+}
+
+
+.dd-wrapper > .dd-header-title {
+  font-weight: 300;
+  margin: 2px 20px;
+  margin-right: 30px;
+}
+
+.dd-wrapper > .dd-list {
+  z-index: 10;
+  position: absolute;
+  width: 100%;
+  border: 1px solid rgb(223, 223, 223);
+  border-top: none;
+  border-bottom-right-radius: 3px;
+  border-bottom-left-radius: 3px;
+  background-color: white;
+  box-shadow: 0 2px 5px -1px rgb(232, 232, 232);
+  font-weight: 700;
+  padding: 15px 0;
+  max-height: 215px;
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 0;
+  padding-top: 0;
+  box-sizing: border-box;
+}
+
+.dd-wrapper > .dd-list > .dd-list-item {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  font-size: 12px;
+  padding: 8px 10px;
+  cursor: default;
+}
+
+.dd-wrapper > .dd-list > .dd-list-item > span {
+  width: calc(100% - 15px);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.dd-wrapper > .dd-list > .dd-list-item > img {
+  width: 15px;
+  height: 15px;
+}
+
+.dd-wrapper > .dd-list > .dd-list-item.selected {
+  color: white;
+  background-color: #FFCC01;
+}
+
+.dd-wrapper > .dd-list > .dd-list-item:hover {
+  color: white;
+  background-color: #FFCC01;
+}

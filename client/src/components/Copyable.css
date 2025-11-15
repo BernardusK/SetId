@@ -1,0 +1,23 @@
+div.copyable {
+  cursor: copy;
+  display: block;
+  width: 100%;
+}
+div.copyable {
+  display: flex;
+  align-content: center;
+}
+div.copyable i {
+  margin-left: 10px;
+}
+div.copyable.clip span {
+  display: inline-block;
+  width: calc(90% - 10px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+div.copyable.clip i {
+  display: inline-block;
+  width: 10%;
+}

@@ -1,0 +1,10 @@
+.button {
+  background-color: #398ef5;
+  color: #ffffff;
+  text-transform: uppercase;
+  height: 49px;
+  border-radius: 6px;
+  width: 100%;
+  font-weight: 700;
+  font-size: 14px;
+}

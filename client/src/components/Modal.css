@@ -1,0 +1,30 @@
+.modal > .mask {  
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 100%;
+  background-color: rgba(0,0,0,0.45);
+}
+.modal > .content {
+  position: absolute;
+  top: 100px;
+  left: 45vw;
+  width: 90vw;
+  transform: translateX(-45%);
+}
+.modal > .content > .box {
+  position: relative;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 0;
+  max-height: 350px;
+  overflow-y: auto;
+  border-radius: 4px;
+  -webkit-box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  pointer-events: auto;
+}
